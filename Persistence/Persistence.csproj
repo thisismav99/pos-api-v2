@@ -23,7 +23,6 @@
     <Folder Include="Configurations\PointOfSales\Carts\" />
     <Folder Include="Configurations\PointOfSales\Inventories\" />
     <Folder Include="Configurations\Users\" />
-    <Folder Include="Repositories\" />
   </ItemGroup>
 
 </Project>

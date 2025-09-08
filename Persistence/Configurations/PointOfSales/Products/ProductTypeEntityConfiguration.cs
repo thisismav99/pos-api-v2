@@ -12,7 +12,7 @@ namespace Persistence.Configurations.PointOfSales.Products
             builder.Property(x => x.Id).ValueGeneratedOnAdd();
             builder.Property(x => x.Type).HasMaxLength(100).IsRequired();
             builder.Property(x => x.DateCreated).IsRequired();
-            builder.Property(x => x.DateUpdated);
+            builder.Property(x => x.DateUpdated).IsRequired(false);
             builder.Property(x => x.IsActive).HasDefaultValue(true).IsRequired();
         }
     }

@@ -16,7 +16,7 @@ namespace Persistence.Configurations.PointOfSales.Products
             builder.Property(x => x.CurrencyId).IsRequired();
             builder.Property(x => x.ProductTypeId).IsRequired();
             builder.Property(x => x.DateCreated).IsRequired();
-            builder.Property(x => x.DateUpdated);
+            builder.Property(x => x.DateUpdated).IsRequired(false);
             builder.Property(x => x.IsActive).HasDefaultValue(true).IsRequired();
 
             builder.HasOne(p => p.Currency)

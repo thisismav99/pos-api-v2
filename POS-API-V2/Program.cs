@@ -1,3 +1,4 @@
+using Infrastructure;
 using Persistence;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -7,6 +8,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 builder.Services.RegisterPersistence(builder.Configuration.GetConnectionString("PosDb")!);
+builder.Services.RegisterInfrastructure();
 
 var app = builder.Build();
 

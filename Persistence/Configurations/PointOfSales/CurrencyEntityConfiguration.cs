@@ -13,7 +13,7 @@ namespace Persistence.Configurations.PointOfSales
             builder.Property(x => x.Name).HasMaxLength(50).IsRequired();
             builder.Property(x => x.Symbol).HasMaxLength(1).IsRequired();
             builder.Property(x => x.DateCreated).IsRequired();
-            builder.Property(x => x.DateUpdated);
+            builder.Property(x => x.DateUpdated).IsRequired(false);
             builder.Property(x => x.IsActive).HasDefaultValue(true).IsRequired();
         }
     }
